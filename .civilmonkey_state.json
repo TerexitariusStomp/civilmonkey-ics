@@ -12202,6 +12202,82 @@
      "deadline": false
     }
    ]
+  },
+  "273": {
+   "text": "live now:\nGiveth space at the beginning of the Winter quadratic funding round that just started\n4pmUTC https://x.com/giveth/status/2133335644696912332?s=46 \nin 4 hours: Jose is hosting a space for / with more people in the round - he and a few others will be hosting regular community spaces for projects to share  https://x.com/joseacabrerav/status/2133337556678828386 \nThe Winter quadratic ending Rond is live now on giveth.io/qf until January 10th \nyou can nominate projects to enter the round as long as you have a Giver NFT\nnominate.giveth.io\nGiver NFT: giveth.io/nft \nProjects can only be nominated if the projects are GIVBack eligible (meets Giveth\u2019s criteria of public goods) and if they have wallet addresses on 7 networks\nProjects can be nominated until December 22nd\nTakes 3 days to actually be shown after being nominated due to admin (checking that the project pages don\u2019t have scam links etc)\ndetails:  https://www.giveth.io/qf/winter via  https://x.com/giveth/status/2133240219692581315?s=46\nThe more donors a project has, the more the projects  receives from the 75kUSD total matching pool available this round. The maximum a project can get is about 1500USD (mentioned about 5 minutes into the recorded X space linked above). The 75kUSD matching pool come from Wintermute. Currently there are 89 projects in the round\n\n\nin half an hour:\nDec 17 5pm UTC online DWeb winter holiday meet up \nhttps://tix.dod.ngo/dwebcamp/dweb-eoy-2026/\n\nalso 5pmUTC p2p demo day by memory research group: https://discord.gg/WPQ9Rv8rQ via https://x.com/keikreutler/status/2133564344264712374\n\n\nin 1.5h:\nThu, dec17 6pmUTC funding the commons end of the year call\nhttps://luma.com/townhall-commons-ai\nvia\nhttps://x.com/FundingCommons/status/2130247722695573879\n\n\nDec 22nd wise crowds with Zach Miltz - Ecstatic World\nhttps://luma.com/86vucqis \n\n\nRecorded end of year call of robust open online safety tools (ROOST) https://www.youtube.com/live/aNIQ7iy1vf4 via\n https://bsky.app/profile/roost.tools/post/3n4dhliozj222\n\n\na lot more events and opportunities retweeted on x.com/civilmonkey and  https://bsky.app/profile/civilmonkey.bsky.social",
+   "posted": "2026-12-17T16:24:44+00:00",
+   "events": [
+    {
+     "uid": "civilmonkey-273-0-2d4059e101@telegram",
+     "start": "2026-12-17T16:24:44+00:00",
+     "end": "2026-12-17T17:24:44+00:00",
+     "all_day": false,
+     "title": "Giveth space beginning of Winter quadratic funding round that just started",
+     "loc": null,
+     "line": "live now:",
+     "deadline": false
+    },
+    {
+     "uid": "civilmonkey-273-1-3db443280d@telegram",
+     "start": "2026-12-17T16:24:44+00:00",
+     "end": "2026-12-17T17:24:44+00:00",
+     "all_day": false,
+     "title": "Winter quadratic ending Rond is giveth.io/qf",
+     "loc": null,
+     "line": "The Winter quadratic ending Rond is live now on giveth.io/qf until January 10th",
+     "deadline": false
+    },
+    {
+     "uid": "civilmonkey-273-2-86454470e5@telegram",
+     "start": "2026-12-17T16:54:44+00:00",
+     "end": "2026-12-17T17:54:44+00:00",
+     "all_day": false,
+     "title": "DWeb winter holiday meet up",
+     "loc": null,
+     "line": "in half an hour:",
+     "deadline": false
+    },
+    {
+     "uid": "civilmonkey-273-3-ed65379f1a@telegram",
+     "start": "2026-12-22",
+     "end": "2026-12-22",
+     "all_day": true,
+     "title": "Projects can be nominated",
+     "loc": null,
+     "line": "Projects can be nominated until December 22nd",
+     "deadline": false
+    },
+    {
+     "uid": "civilmonkey-273-4-09e7cc062d@telegram",
+     "start": "2026-12-17T17:00:00+00:00",
+     "end": "2026-12-17T18:00:00+00:00",
+     "all_day": false,
+     "title": "DWeb winter holiday meet up",
+     "loc": null,
+     "line": "Dec 17 5pm UTC online DWeb winter holiday meet up",
+     "deadline": false
+    },
+    {
+     "uid": "civilmonkey-273-5-43444d6ee5@telegram",
+     "start": "2026-12-17T18:00:00+00:00",
+     "end": "2026-12-17T19:00:00+00:00",
+     "all_day": false,
+     "title": "Thu funding commons end of year call",
+     "loc": null,
+     "line": "Thu, dec17 6pmUTC funding the commons end of the year call",
+     "deadline": false
+    },
+    {
+     "uid": "civilmonkey-273-6-08b9c3e45e@telegram",
+     "start": "2026-12-22",
+     "end": "2026-12-22",
+     "all_day": true,
+     "title": "wise crowds with Zach Miltz - Ecstatic World",
+     "loc": null,
+     "line": "Dec 22nd wise crowds with Zach Miltz - Ecstatic World",
+     "deadline": false
+    }
+   ]
   }
  }
 }
