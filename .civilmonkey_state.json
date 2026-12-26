@@ -12278,6 +12278,22 @@
      "deadline": false
     }
    ]
+  },
+  "274": {
+   "text": "Scam alert: telegram groups with cloned member lists:\n\nthe \u201aRegens Unite Global\u2019 and \u201aARTIZEN COMMUNITY\u2018 telegram groups were duplicated with most members of the real ones added. the fake groups are filled with messages about a crypto gold trading strategy and soliciting DMs to get an (I expect scam) link, the real groups are not filled with messages about that.\n\n\nrest of this message are detailed notes about this:\n\n\nIf it sounds like a scam, it probably is one - in this case the scam groups are filled with fluff accounts blabbering about a crypto gold trading something\n\n\nHow to spot which one is real and which one is fake:\n\u2022 Hold on a message; if you can copy the text, it\u2019s the real one. If you see no option to copy the text and only the (copy link menu option), it\u2019s the fake one.\n\u2022 If it has channels for different topics within the group, it\u2019s the real one.\n\u2022 If there are messages before December 2026, it\u2019s the real one.\n\u2022 take a screenshot - if most of the chat is blacked/greyed out in the screenshot, it\u2019s the fake one\nIn the real group there are messages warning about the fake one.\n\nOwner of the real ARTIZEN COMMUNITY tg group with 310 members: @marsxr\nOwner of the fake ARTIZEN COMMUNITY Telegram group with 394 members: @marsxr1\n\n\nOwner of the real Regens Unite Global Telegram group with 685: @sunnyleen\nOwner of the fake Regens Unite Global Telegram group with 588: @sunnyIeen  (with a capital i instead of the lower case L that\u2019s in the fake username)\n\nThese were the numbers and handles at the time of writing this. I expect the member numbers of the fake groups to decrease as people see that they have unwillingly been added to a scam group and leave. \n\n\n\n\n\n\nWhat\u2019s similar and why I\u2019m even sending a notification about this:\nThe name and photo of the group look the same.\nThe usernames and photos of the owners and admins of the real and fake groups look almost the same.\nMost members of the real group were automatically added to the recently created fake clone group - meaning: there are many legit acconts in the fake group because they\u2019ve been added by the scammers without their consent.\n\n\n\nthe most constructive thing is to report the impersonator accounts who own the fake groups. That hopefully should lead to the deletion of the fake groups and accounts.\n\n\n\nPlease be careful; especially if someone is offering you something that sonds off. Let\u2019s make sure with swarm intelligence that no one gets hurt by this. \n\nIt is a great time to be offline.",
+   "posted": "2026-12-26T00:42:07+00:00",
+   "events": [
+    {
+     "uid": "civilmonkey-274-0-dbae85ac5f@telegram",
+     "start": "2026-12-20",
+     "end": "2026-12-20",
+     "all_day": true,
+     "title": "If there are messages before 26 it s real one",
+     "loc": null,
+     "line": "\u2022 If there are messages before December 2026, it\u2019s the real one.",
+     "deadline": false
+    }
+   ]
   }
  }
 }
